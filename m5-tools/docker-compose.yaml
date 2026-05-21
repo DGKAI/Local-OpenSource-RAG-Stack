@@ -1,0 +1,26 @@
+services:
+  ollama-watchdog:
+    image: alpine:latest
+    restart: unless-stopped
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./watchdog.sh:/watchdog.sh
+    entrypoint: ["/bin/sh", "/watchdog.sh"]
+    networks:
+      - rag-network
+
+  homepage:
+    image: ghcr.io/gethomepage/homepage:latest
+    restart: unless-stopped
+    ports:
+      - "8888:3000"
+    volumes:
+      - ./homepage:/app/config
+    environment:
+      - TZ=Europe/Berlin
+      - HOMEPAGE_ALLOWED_HOSTS=*
+      - HOMEPAGE_VAR_STACK_HOST=${STACK_HOST}
+    env_file:
+      - ../.env
+    networks:
+      - rag-network

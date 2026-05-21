@@ -1,0 +1,11 @@
+title: DGX Spark – AI Stack
+theme: dark
+color: slate
+headerStyle: clean
+background:
+  opacity: 20
+cardBlur: sm
+layout:
+  AI Stack:
+    style: row
+    columns: 4

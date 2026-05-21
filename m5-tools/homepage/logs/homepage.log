@@ -1,0 +1,35 @@
+[2026-05-21T20:12:48.407Z] info: kubernetes.yaml was copied to the config folder
+[2026-05-21T20:13:31.952Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:32.244Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:32.246Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:32.248Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:32.252Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:32.255Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:32.256Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:32.266Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:32.268Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:32.271Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:32.272Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:32.276Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:43.940Z] error: Host validation failed for: localhost:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:44.106Z] error: Host validation failed for: localhost:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:44.110Z] error: Host validation failed for: localhost:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:44.116Z] error: Host validation failed for: localhost:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:44.119Z] error: Host validation failed for: localhost:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:44.122Z] error: Host validation failed for: localhost:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:44.124Z] error: Host validation failed for: localhost:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:44.132Z] error: Host validation failed for: localhost:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:44.134Z] error: Host validation failed for: localhost:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:44.151Z] error: Host validation failed for: localhost:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:44.154Z] error: Host validation failed for: localhost:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:44.155Z] error: Host validation failed for: localhost:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:46.000Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:46.002Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:13:48.351Z] error: Host validation failed for: 192.168.2.230:8888. Hint: Set the HOMEPAGE_ALLOWED_HOSTS environment variable to allow requests from this host / port.
+[2026-05-21T20:14:53.343Z] info: docker.yaml was copied to the config folder
+[2026-05-21T20:14:53.345Z] info: custom.css was copied to the config folder
+[2026-05-21T20:14:53.345Z] info: custom.js was copied to the config folder
+[2026-05-21T20:14:53.349Z] info: proxmox.yaml was copied to the config folder
+[2026-05-21T20:14:53.427Z] info: 🌐 i18next is made possible by our own product, Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙
+[2026-05-21T20:18:22.569Z] info: 🌐 i18next is made possible by our own product, Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙
+[2026-05-21T20:20:43.956Z] info: 🌐 i18next is made possible by our own product, Locize — consider powering your project with managed localization (AI, CDN, integrations): https://locize.com 💙

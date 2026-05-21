@@ -1,0 +1,69 @@
+# Architecture
+
+## Design Philosophy
+
+This stack is built around three principles:
+
+1. **Everything local** — no cloud APIs, no external dependencies, full data sovereignty
+2. **Modular** — each module can be started, stopped, or replaced independently
+3. **Observable** — every LLM call is traced, every GPU metric is recorded
+
+## Module Overview
+
+```
+┌─────────────────────────────────────────────────────────┐
+│                    M5 – Tools                           │
+│            Homepage (Landing Page) + Watchdog           │
+└─────────────────────────────────────────────────────────┘
+┌──────────────┐  ┌──────────────┐  ┌────────────────────┐
+│  M1 Found.   │  │ M3 Observ.   │  │    M4 Evals        │
+│  OpenWebUI   │  │  Prometheus  │  │  FastAPI + RAGAS   │
+│  Ollama      │  │  Grafana     │  │  Postgres JobStore  │
+│  Postgres    │  │  Phoenix     │  └────────────────────┘
+└──────────────┘  │  LiteLLM     │
+┌──────────────┐  └──────────────┘
+│  M2 Ingest.  │
+│  Docling     │
+│  BGE-M3 vLLM │
+└──────────────┘
+```
+
+## Data Flow
+
+### Document Ingestion
+```
+PDF Upload → OpenWebUI → Docling (GPU parse) → Chunks → BGE-M3 (embed) → Postgres pgvector
+```
+
+### RAG Query
+```
+User Question → OpenWebUI → BGE-M3 (embed question) → pgvector similarity search → Top-K chunks → LiteLLM → Ollama → Answer
+```
+
+### LLM Tracing
+```
+Every LLM call → LiteLLM proxy → Phoenix (trace storage) → viewable at :6006
+```
+
+### Evaluation
+```
+Eval trigger → RAGAS generates questions from chunks → RAG pipeline → RAGAS scores → Postgres eval_jobs
+```
+
+## Key Design Decisions
+
+### Why Ollama for LLM, vLLM for Embeddings?
+
+Ollama provides the simplest path for running local LLMs without HuggingFace tokens or complex setup. vLLM is used for embeddings because it provides an OpenAI-compatible API that integrates cleanly with OpenWebUI's embedding pipeline.
+
+### Why LiteLLM as proxy?
+
+LiteLLM sits between OpenWebUI and Ollama to enable Phoenix tracing. Without it, LLM calls would not be traced. It also provides a unified API surface for future model swaps.
+
+### Why Postgres for everything?
+
+Postgres with pgvector handles both relational data (OpenWebUI users, chats, knowledge bases) and vector similarity search. One database, one backup strategy, no additional infrastructure.
+
+### Why RAGAS for evaluation?
+
+RAGAS provides reference-free evaluation metrics (faithfulness, answer relevancy) that work without pre-labeled ground truth data. This makes it suitable for generic use across any document collection.

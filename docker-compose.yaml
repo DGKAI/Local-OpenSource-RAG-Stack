@@ -1,0 +1,11 @@
+networks:
+  rag-network:
+    driver: bridge
+
+include:
+  - m1-foundation/docker-compose.yaml
+  - m2-ingestion/docker-compose.yaml
+  - m3-observability/docker-compose.yaml
+  - m4-evals/docker-compose.yaml
+  - m5-tools/docker-compose.yaml
+  - docs/docker-compose.yaml

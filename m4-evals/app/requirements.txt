@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+ragas
+langchain
+langchain-openai
+asyncpg
+psycopg2-binary
+arize-phoenix-otel
+opentelemetry-sdk
+httpx
+python-dotenv

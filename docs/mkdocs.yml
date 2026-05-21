@@ -1,0 +1,35 @@
+site_name: DGX Spark – AI Stack
+site_description: Local AI RAG System on NVIDIA DGX Spark
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: green
+    accent: light green
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - toc.integrate
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - Modules:
+    - M1 Foundation: m1-foundation.md
+    - M2 Ingestion: m2-ingestion.md
+    - M3 Observability: m3-observability.md
+    - M4 Evals: m4-evals.md
+    - M5 Tools: m5-tools.md
+  - Guides:
+    - Adding Documents: guides/adding-documents.md
+    - Improving RAG: guides/improving-rag.md
+    - Adding Agents: guides/adding-agents.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tabbed
+  - pymdownx.details

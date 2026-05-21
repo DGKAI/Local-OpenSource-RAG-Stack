@@ -1,0 +1,33 @@
+- AI Stack:
+    - OpenWebUI:
+        href: http://{{HOMEPAGE_VAR_STACK_HOST}}:3000
+        description: Chat Interface & Knowledge Base
+        icon: open-webui
+    - Grafana:
+        href: http://{{HOMEPAGE_VAR_STACK_HOST}}:3001
+        description: System & GPU Monitoring
+        icon: grafana
+    - Phoenix:
+        href: http://{{HOMEPAGE_VAR_STACK_HOST}}:6006
+        description: LLM Tracing & Observability
+        icon: arize
+    - RAG Eval Service:
+        href: http://{{HOMEPAGE_VAR_STACK_HOST}}:8080
+        description: RAGAS Evaluation Dashboard
+        icon: flask
+    - Docling:
+        href: http://{{HOMEPAGE_VAR_STACK_HOST}}:5001/ui
+        description: Document Parser
+        icon: docker
+    - Prometheus:
+        href: http://{{HOMEPAGE_VAR_STACK_HOST}}:9090
+        description: Metrics
+        icon: prometheus
+    - LiteLLM:
+        href: http://{{HOMEPAGE_VAR_STACK_HOST}}:4000
+        description: LLM Proxy
+        icon: litellm
+    - Docs:
+        href: http://{{HOMEPAGE_VAR_STACK_HOST}}:8000
+        description: Stack Documentation
+        icon: mkdocs

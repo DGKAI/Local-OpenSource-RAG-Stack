@@ -1,0 +1,19 @@
+services:
+  eval-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      - POSTGRES_USER=${POSTGRES_USER}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
+      - POSTGRES_DB=${POSTGRES_DB}
+      - POSTGRES_HOST=postgres
+      - EMBEDDING_URL=http://embedding:8000/v1
+      - LLM_URL=http://litellm:4000/v1
+      - LLM_API_KEY=sk-rag-system
+      - LLM_MODEL=gpt-oss:20b
+      - PHOENIX_ENDPOINT=http://phoenix:6006/v1/traces
+    networks:
+      - rag-network
