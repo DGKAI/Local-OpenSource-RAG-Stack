@@ -22,21 +22,30 @@ async def get_db():
 
 
 async def init_db():
-    conn = await get_db()
-    await conn.execute("""
-        CREATE TABLE IF NOT EXISTS eval_jobs (
-            id TEXT PRIMARY KEY,
-            collection TEXT NOT NULL,
-            status TEXT NOT NULL DEFAULT 'queued',
-            progress TEXT,
-            scores JSONB,
-            error TEXT,
-            questions JSONB,
-            created_at TIMESTAMP DEFAULT NOW(),
-            updated_at TIMESTAMP DEFAULT NOW()
-        )
-    """)
-    await conn.close()
+    import asyncio
+    for i in range(10):
+        try:
+            conn = await get_db()
+            await conn.execute("""
+                CREATE TABLE IF NOT EXISTS eval_jobs (
+                    id TEXT PRIMARY KEY,
+                    collection TEXT NOT NULL,
+                    status TEXT NOT NULL DEFAULT 'queued',
+                    progress TEXT,
+                    scores JSONB,
+                    error TEXT,
+                    questions JSONB,
+                    created_at TIMESTAMP DEFAULT NOW(),
+                    updated_at TIMESTAMP DEFAULT NOW()
+                )
+            """)
+            await conn.close()
+            print("Database initialized successfully")
+            return
+        except Exception as e:
+            print(f"Waiting for Postgres... ({i+1}/10): {e}")
+            await asyncio.sleep(5)
+    raise Exception("Postgres not available after 10 retries")
 
 
 async def save_job(job_id: str, data: dict):
